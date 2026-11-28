@@ -3,13 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Weeknight Kitchen</title>
+<title>Household Ledger</title>
 <link rel="stylesheet" href="style.css">
 <script type="module" src="main.js"></script>
 </head>
 <body>
-<header><a href="#/">Weeknight Kitchen</a></header>
-<main id="app"></main>
-<footer>Six recipes for busy evenings.</footer>
+<header>
+  <div class="wrap head-row">
+    <a class="brand" href="#/">Household Ledger</a>
+    <nav aria-label="Sections">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/planner" data-nav="planner">Budget planner</a>
+      <a href="#/tracker" data-nav="tracker">Expense tracker</a>
+      <a href="#/goals" data-nav="goals">Savings goals</a>
+      <a href="#/guides" data-nav="guides">Guides</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer>
+  <div class="wrap">
+    <p>Household Ledger is a worked example: one family's monthly budget, built from
+    U.S. Bureau of Labor Statistics spending averages. Figures are cited on each page.</p>
+    <p><a href="#/guides">Budgeting guides</a> · <a href="#/planner">Plan your own budget</a></p>
+  </div>
+</footer>
 </body>
 </html>
